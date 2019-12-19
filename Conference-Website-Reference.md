@@ -1,3 +1,9 @@
+## Curate
+
+- https://conferences.css-tricks.com/
+
+## List
+
 - https://www.dotcss.io/
 - https://www.dotconferences.com/
 - https://2019.jsconf.asia/
