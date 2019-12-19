@@ -4,3 +4,4 @@
 - https://2019.jsconf.eu/
 - https://2019.jsconfbp.com/
 - https://www.jsconfhi.com/
+- https://2018.jsconf.is/
