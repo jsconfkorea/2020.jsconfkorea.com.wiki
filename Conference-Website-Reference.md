@@ -11,3 +11,6 @@
 - https://2019.jsconfbp.com/
 - https://www.jsconfhi.com/
 - https://2018.jsconf.is/
+- https://smashingconf.com/
+- https://jscamp.tech/
+- https://csscamp.tech/
