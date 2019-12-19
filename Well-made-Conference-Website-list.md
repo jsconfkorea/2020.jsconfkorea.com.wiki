@@ -2,3 +2,4 @@
 - https://www.dotconferences.com/
 - https://2019.jsconf.asia/
 - https://2019.jsconf.eu/
+- https://2019.jsconfbp.com/
