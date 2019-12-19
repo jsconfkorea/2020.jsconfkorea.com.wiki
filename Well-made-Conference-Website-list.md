@@ -1,1 +1,2 @@
 - https://www.dotcss.io/
+- https://www.dotconferences.com/
