@@ -1,2 +1,4 @@
 - https://www.dotcss.io/
 - https://www.dotconferences.com/
+- https://2019.jsconf.asia/
+- https://2019.jsconf.eu/
